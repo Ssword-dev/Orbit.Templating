@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Orbit.Templating.Tests/Orbit.Templating.Tests.csproj" />
+  <Project Path="Orbit.Templating/Orbit.Templating.csproj" />
+</Solution>
